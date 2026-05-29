@@ -22,13 +22,6 @@ is implemented by the staged scripts under `transform/`. The two phases are
 connected through JSON artifacts, so the build system and downstream toolchain
 of the target program remain unmodified.
 
-> **Scope of this README.** This document covers the analysis stage and the
-> Coccinelle-based transformation stages (Steps 5–7 of the legacy pipeline).
-> The earlier preparation stages (typedef resolution, preprocessing,
-> function-pointer map extraction, and declaration extraction; legacy Steps
-> 1–4) are prerequisites that produce the JSON consumed by Step 5 and are not
-> repeated here.
-
 ---
 
 ## 1. Methodology
