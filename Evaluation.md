@@ -268,3 +268,4 @@ xvfb-run ./run_origin.sh
 - Binary executables are not included; build from source for reproducibility.
 - I/O-intensive tests use `/dev/shm` (RAM disk) to reduce variance.
 - The environment and the Results Summary above are aligned with the final paper (Intel i7-14700H, 16 GB, Ubuntu 22.04.5; values from Table 5). If your artifact machine differs, update the Environment section accordingly.
+- 
